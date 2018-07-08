@@ -5,5 +5,4 @@
 
 # Package Manager
 
-* Yarn
-* NPM
+* Yarn / NPM
